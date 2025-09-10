@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web lab1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.5em;
+            background: white;
+            color: white;
+            text-align: center;
+        }
+
+        .header, .footer {
+            background: green;
+            color: white;
+            padding: 10px;
+        }
+
+        .content {
+            background: blue;
+            margin: 20px auto;
+            padding: 20px;
+            width: 400px;
+            text-align: left;
+            position: relative;
+        }
+
+        .content h1 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        ul > li {
+            margin-left: 20px;
+            list-style: disc;
+        }
+
+        ul > li:first-child {
+            color: white;
+        }
+
+        ul > li:nth-child(2) {
+            color: lightblue;
+        }
+
+        ul > li:last-child {
+            color: white;
+        }
+
+        .grid-box {
+            display: grid;
+            grid-template-columns: repeat(3, 40px);
+            grid-template-rows: repeat(3, 40px);
+            gap: 2px;
+            margin: 10px auto;
+            width: 130px;
+        }
+
+        .grid-box div {
+            border: 1px solid white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #2222aa;
+            color: white;
+        }
+
+        .grid-box div:first-child {
+            background: green;
+        }
+
+        .grid-box div:nth-child(7) {
+            background: red;
+        }
+
+        .thumb {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            width: 32px;
+            height: 32px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav>
+            Hello, Header!
+        </nav>
+    </header>
+
+    <div class="content">
+        <h1>Hello, content!</h1>
+        <section>
+		<h2 class="sr-only">Section: intro</h2>
+            <aside>
+                <img src="images.png" alt="logo" width="70" height="70" >
+            </aside>
+            <p>
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+                It has survived not only five centuries, but also the leap into electronic typesetting,
+                remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets 
+                containing Lorem Ipsum passages, and more recently with desktop publishing software 
+                like Aldus PageMaker including versions of Lorem Ipsum.
+            </p>
+            <p>
+                <a href="http://www.csd.tsu.ru" style="color: orange;">www.csd.tsu.ru</a>
+            </p>
+        </section>
+
+        <h2><span style="color:red;">Here</span> is the list:</h2>
+        <ul>
+            <li>Value 1</li>
+            <li><span>Value 2</span></li>
+            <li>Value 3</li>
+        </ul>
+
+        <h2>Here are some visual styles:</h2>
+        <p><i>Italic</i></p>
+        <p><b>Bold</b></p>
+        <p><u>UnderLined</u></p>
+        <p><span style="text-decoration: line-through;">Line through</span></p>
+
+        <div class="grid-box">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+        </div>
+
+        <img class="thumb" src="images.png" alt="thumbs up" >
+    </div>
+
+    <footer class="footer">
+        Hello, Footer!
+    </footer>
+</body>
+</html>
